@@ -89,3 +89,18 @@ if (legacyAnchors[window.location.hash]) {
   history.replaceState(null, "", target);
   requestAnimationFrame(() => document.querySelector(target)?.scrollIntoView());
 }
+
+// O site observa o clique, sem confirmação de envio ou de consulta marcada.
+document.querySelectorAll("a[data-booking-source]").forEach((link) => {
+  link.addEventListener("click", () => {
+    if (typeof window.gtag !== "function") return;
+
+    window.gtag("event", "conversion", {
+      send_to: "AW-18448767678/6pNuCIG8w_ccEL61h91E",
+    });
+    window.gtag("event", "whatsapp_click", {
+      send_to: "G-HT7BBS2ZR2",
+      button_location: link.dataset.bookingSource,
+    });
+  });
+});

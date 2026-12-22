@@ -47,11 +47,14 @@
     <script src="index.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-HT7BBS2ZR2"></script>
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-HT7BBS2ZR2');
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        window.dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("set", "allow_ad_personalization_signals", false);
+      gtag("config", "G-HT7BBS2ZR2");
+      gtag("config", "AW-18448767678");
     </script>
   </head>
   <body>
@@ -75,6 +78,7 @@
         </nav>
         <a
           class="button button--sand header-booking"
+          data-booking-source="header"
           href="https://wa.me/5516981856481?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Iago%20Caires."
           target="_blank"
           rel="noopener noreferrer"
@@ -130,6 +134,7 @@
           </p>
           <a
             class="button button--sand hero-booking"
+            data-booking-source="hero"
             href="https://wa.me/5516981856481?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Iago%20Caires."
             target="_blank"
             rel="noopener noreferrer"
@@ -221,6 +226,7 @@
             <h2 id="consultation-title">Como funciona a consulta?</h2>
             <a
               class="text-link text-link--arrow"
+              data-booking-source="atendimento"
               href="https://wa.me/5516981856481?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Iago%20Caires."
               target="_blank"
               rel="noopener noreferrer"
@@ -590,6 +596,7 @@
           </p>
           <a
             class="button button--sand"
+            data-booking-source="contato"
             href="https://wa.me/5516981856481?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Iago%20Caires."
             target="_blank"
             rel="noopener noreferrer"
@@ -684,6 +691,7 @@
               height="22"
             />Instagram</a
           ><a
+            data-booking-source="footer"
             href="https://wa.me/5516981856481?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Iago%20Caires."
             target="_blank"
             rel="noopener noreferrer"
